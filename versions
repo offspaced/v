@@ -1,14 +1,6 @@
 {
   "versions": {
-    "0.0.50": {
-      "one": true,
-      "two": false,
-      "three": false,
-    },
-    "0.0.51": {
-      "one": false,
-      "two": false,
-      "three": false
-    }
+    "0.0.50": ["one", "two"],
+    "0.0.51": ["two"]
   }
 }
